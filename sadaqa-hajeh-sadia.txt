@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صدقة جارية على روح الحاجة سعديه أحمد إبراهيم</title>
+<style>
+    body {
+        font-family: 'Arial', sans-serif;
+        margin: 0;
+        padding: 0;
+        direction: rtl;
+        text-align: center;
+        color: #333;
+        background: linear-gradient(to bottom, #f0f4c3, #e0f7fa);
+    }
+
+    header {
+        background: rgba(69,90,100,0.85);
+        color: white;
+        padding: 25px 0;
+        font-size: 28px;
+        font-weight: bold;
+        animation: slideDown 2s ease-out;
+    }
+
+    @keyframes slideDown {
+        from {transform: translateY(-50px); opacity:0;}
+        to {transform: translateY(0); opacity:1;}
+    }
+
+    .container {
+        padding: 20px;
+        background: rgba(255,255,255,0.9);
+        margin: 30px auto;
+        max-width: 800px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    }
+
+    .quran, .dua {
+        background: #eceff1;
+        margin: 15px auto;
+        padding: 20px;
+        border-radius: 12px;
+        font-size: 20px;
+        line-height: 1.6;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .quran:hover, .dua:hover {
+        transform: scale(1.02);
+        box-shadow: 0 0 25px rgba(0,0,0,0.3);
+    }
+
+    h3 {
+        color: #00796b;
+        margin-bottom: 15px;
+    }
+
+    p {
+        margin: 10px 0;
+    }
+
+    @keyframes fadeIn {
+        from {opacity:0;}
+        to {opacity:1;}
+    }
+</style>
+</head>
+<body>
+
+<header>🌸 صدقة جارية على روح الحاجة سعديه أحمد إبراهيم 🌸</header>
+
+<div class="container">
+    <p>اللهم ارحمها، واغفر لها، واجعل قبرها روضةً من رياض الجنة 🌿</p>
+
+    <div class="quran">
+        <h3>سورة الفاتحة</h3>
+        <p>
+        بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ<br>
+        الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ<br>
+        الرَّحْمَٰنِ الرَّحِيمِ<br>
+        مَالِكِ يَوْمِ الدِّينِ<br>
+        إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ<br>
+        اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ<br>
+        صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ
+        </p>
+    </div>
+
+    <div class="dua">
+        <h3>أدعية للمرحومة</h3>
+        <p>اللهم اجعل قبرها روضةً من رياض الجنة 🌿</p>
+        <p>اللهم اغفر لها وارحمها، واجعل الجنة مثواها 🌸</p>
+        <p>اللهم اجعل عملها الصالح في ميزان حسناتها دائمًا 💖</p>
+        <p>اللهم اجعلها من الذين تقول لهم: "ادخلوا الجنة بسلام" 🕊️</p>
+        <p>اللهم اجعلها في أعلى درجات الفردوس مع النبيين والصديقين والشهداء والصالحين 🌟</p>
+        <p>اللهم اجمعنا بها في الجنة برحمتك يا أرحم الراحمين 🤲</p>
+    </div>
+</div>
+
+</body>
+</html>
